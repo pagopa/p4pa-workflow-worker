@@ -24,6 +24,11 @@ java {
   }
 }
 
+tasks.withType<JavaCompile>().configureEach {
+  options.encoding = "UTF-8"
+  options.compilerArgs.addAll(listOf("-Xlint:unchecked", "-Xlint:deprecation"))
+}
+
 configurations {
   compileOnly {
     extendsFrom(configurations.annotationProcessor.get())
@@ -225,9 +230,12 @@ openApiGenerate {
   modelPackage.set("it.gov.pagopa.pu.worker.dto.generated")
   configOptions.set(
     mapOf(
+      "generateJsonIncludeAnnotations" to "true",
+      "generateJsonSetterNullsAnnotations" to "false",
       "dateLibrary" to "java8",
       "requestMappingMode" to "api_interface",
       "useSpringBoot4" to "true",
+      "useJspecify" to "true",
       "useJackson3" to "true",
       "interfaceOnly" to "true",
       "useTags" to "true",
