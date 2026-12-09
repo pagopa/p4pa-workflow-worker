@@ -79,7 +79,7 @@ val grpcBomVersion = "1.85.1"
 val guavaVersion = "33.8.0-jre"
 val commonsLang3Version = "3.21.0"
 
-val p4paActivitiesVersion = "1.210.10"
+val p4paActivitiesVersion = "P4ADEV5316-SNAPSHOT"
 
 // CVE Security dependencies
 val jackson2DatabindVersion = "2.22.3"
