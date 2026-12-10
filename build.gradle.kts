@@ -24,6 +24,11 @@ java {
   }
 }
 
+tasks.withType<JavaCompile>().configureEach {
+  options.encoding = "UTF-8"
+  options.compilerArgs.addAll(listOf("-Xlint:unchecked", "-Xmaxwarns", "-1", "-Xlint:deprecation"))
+}
+
 configurations {
   compileOnly {
     extendsFrom(configurations.annotationProcessor.get())
@@ -74,7 +79,7 @@ val grpcBomVersion = "1.85.1"
 val guavaVersion = "33.8.0-jre"
 val commonsLang3Version = "3.21.0"
 
-val p4paActivitiesVersion = "1.210.10"
+val p4paActivitiesVersion = "1.210.13"
 
 // CVE Security dependencies
 val jackson2DatabindVersion = "2.22.3"
@@ -225,9 +230,12 @@ openApiGenerate {
   modelPackage.set("it.gov.pagopa.pu.worker.dto.generated")
   configOptions.set(
     mapOf(
+      "generateJsonIncludeAnnotations" to "true",
+      "generateJsonSetterNullsAnnotations" to "false",
       "dateLibrary" to "java8",
       "requestMappingMode" to "api_interface",
       "useSpringBoot4" to "true",
+      "useJspecify" to "true",
       "useJackson3" to "true",
       "interfaceOnly" to "true",
       "useTags" to "true",
