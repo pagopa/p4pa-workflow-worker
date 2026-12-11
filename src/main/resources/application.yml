@@ -150,6 +150,7 @@ spring:
               min-concurrent-task-pollers: "\${WF_SEND_RESERVED_NOTIFICATION_MIN_POLLER_SIZE:1}"
               max-concurrent-task-pollers: "\${WF_SEND_RESERVED_NOTIFICATION_MAX_POLLER_SIZE:3}"
         rate-limits:
+          # TODO https://pagopa.atlassian.net/jira/browse/P4ADEV-5375 analyze performance and re-evaluate this value after the BE tasks are completed
           max-task-queue-activities-per-second: "\${WF_SEND_RESERVED_NOTIFICATION_MAX_TASK_QUEUE_ACTIVITIES_PER_SECOND:2}"
         activity-beans:
           - preloadSendFileActivityImpl
