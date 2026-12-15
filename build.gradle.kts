@@ -70,7 +70,7 @@ val micrometerPrometheusVersion = "1.18.0"
 val httpClientVersion = "5.6.6"
 val httpCoreVersion = "5.5.1"
 val kafkaAppender = "0.2.0-RC2"
-val lz4JavaVersion = "1.16.0"
+val kafkaClientVersion = "4.4.0"
 val otelVersion = "1.69.0"
 val bouncycastleVersion = "1.87"
 val temporalVersion = "1.42.0"
@@ -100,10 +100,11 @@ dependencies {
   implementation("org.apache.commons:commons-lang3:$commonsLang3Version")
   implementation("org.openapitools:jackson-databind-nullable:$openApiToolsVersion")
   implementation("com.github.danielwegener:logback-kafka-appender:$kafkaAppender") {
-    exclude(group = "org.lz4", module = "lz4-java")
-      exclude(group = "org.xerial.snappy", module = "snappy-java")
+    exclude(group = "org.apache.kafka", module = "kafka-clients")
   }
-  implementation("at.yawk.lz4:lz4-java:$lz4JavaVersion")
+  implementation("org.apache.kafka:kafka-clients:$kafkaClientVersion") {
+    exclude(group = "org.xerial.snappy", module = "snappy-java")
+  }
   implementation("org.bouncycastle:bcprov-jdk18on:$bouncycastleVersion")
   implementation("it.gov.pagopa.payhub:p4pa-payhub-activities:$p4paActivitiesVersion") {
     exclude(group = "org.glassfish.jaxb", module = "jaxb-core")
