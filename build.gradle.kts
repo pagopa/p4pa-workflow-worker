@@ -77,7 +77,6 @@ val temporalVersion = "1.42.0"
 val protobufJavaVersion = "4.37.0"
 val grpcBomVersion = "1.86.0"
 val guavaVersion = "33.8.0-jre"
-val commonsLang3Version = "3.22.0"
 
 val p4paActivitiesVersion = "1.210.14"
 
@@ -94,10 +93,7 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("io.micrometer:micrometer-tracing-bridge-otel:$micrometerOtelBridgeVersion")
   implementation("io.micrometer:micrometer-registry-prometheus:$micrometerPrometheusVersion")
-  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:$springDocOpenApiVersion") {
-    exclude(group = "org.apache.commons", module = "commons-lang3")
-  }
-  implementation("org.apache.commons:commons-lang3:$commonsLang3Version")
+  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:$springDocOpenApiVersion")
   implementation("org.openapitools:jackson-databind-nullable:$openApiToolsVersion")
   implementation("com.github.danielwegener:logback-kafka-appender:$kafkaAppender") {
     exclude(group = "org.apache.kafka", module = "kafka-clients")
