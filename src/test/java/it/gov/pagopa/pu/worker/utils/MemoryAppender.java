@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.worker.util;
+package it.gov.pagopa.pu.worker.utils;
 
 import ch.qos.logback.classic.spi.ILoggingEvent;
 import ch.qos.logback.core.read.ListAppender;
