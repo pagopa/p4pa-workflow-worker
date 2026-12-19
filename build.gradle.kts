@@ -78,7 +78,7 @@ val protobufJavaVersion = "4.37.0"
 val grpcBomVersion = "1.86.0"
 val guavaVersion = "33.8.0-jre"
 
-val p4paActivitiesVersion = "1.210.14"
+val p4paActivitiesVersion = "1.210.15"
 
 // CVE Security dependencies
 val jackson2DatabindVersion = "2.22.3"
