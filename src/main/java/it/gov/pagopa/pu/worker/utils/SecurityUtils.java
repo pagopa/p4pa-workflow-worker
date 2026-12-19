@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.worker.util;
+package it.gov.pagopa.pu.worker.utils;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.apache.commons.lang3.ObjectUtils;

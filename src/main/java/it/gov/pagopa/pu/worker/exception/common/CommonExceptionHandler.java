@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.worker.exception.common;
 
 import it.gov.pagopa.payhub.activities.exception.common.*;
-import it.gov.pagopa.payhub.activities.util.Utilities;
+import it.gov.pagopa.payhub.activities.utils.Utilities;
 import it.gov.pagopa.pu.worker.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.worker.dto.generated.WorkerErrorDTO;
 import it.gov.pagopa.pu.worker.exception.transcoder.ExceptionMessageTranscoded;
