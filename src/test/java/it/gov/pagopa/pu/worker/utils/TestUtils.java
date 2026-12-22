@@ -1,6 +1,6 @@
-package it.gov.pagopa.pu.worker.util;
+package it.gov.pagopa.pu.worker.utils;
 
-import it.gov.pagopa.payhub.activities.util.Utilities;
+import it.gov.pagopa.payhub.activities.utils.Constants;
 
 import java.util.Locale;
 import java.util.TimeZone;
@@ -15,7 +15,7 @@ public class TestUtils {
   }
 
   public static void clearDefaultTimezone() {
-    TimeZone.setDefault(Utilities.DEFAULT_TIMEZONE);
+    TimeZone.setDefault(Constants.DEFAULT_TIMEZONE);
   }
 
   public static void clearLocale() {

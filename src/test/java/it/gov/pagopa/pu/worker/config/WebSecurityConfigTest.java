@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.worker.config;
 
-import it.gov.pagopa.pu.worker.util.SecurityUtils;
-import it.gov.pagopa.pu.worker.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.worker.utils.SecurityUtils;
+import it.gov.pagopa.pu.worker.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
