@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.worker.config;
 
-import it.gov.pagopa.pu.worker.util.UtilitiesTest;
+import it.gov.pagopa.pu.worker.utils.UtilitiesTest;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

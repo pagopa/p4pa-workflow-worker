@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.worker;
 
-import it.gov.pagopa.payhub.activities.util.Utilities;
+import it.gov.pagopa.payhub.activities.utils.Constants;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration;
@@ -13,7 +13,7 @@ import java.util.TimeZone;
 public class WorkerApplication {
 
 	public static void main(String[] args) {
-    TimeZone.setDefault(Utilities.DEFAULT_TIMEZONE);
+    TimeZone.setDefault(Constants.DEFAULT_TIMEZONE);
 		SpringApplication.run(WorkerApplication.class, args);
 	}
 
